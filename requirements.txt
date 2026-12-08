@@ -1,0 +1,7 @@
+streamlit>=1.40
+plotly>=5
+yfinance
+numpy
+pandas>=2.1
+matplotlib
+pytest
