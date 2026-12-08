@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+cache_*.csv
+prices.csv
+results.txt
+app_old.py
+.streamlit/secrets.toml
